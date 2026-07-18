@@ -1,0 +1,2 @@
+"""Smoke detection prediction package."""
+
